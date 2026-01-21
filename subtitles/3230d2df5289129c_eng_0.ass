@@ -1,0 +1,217 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.06,0:00:02.98,Default,,0,0,0,,[funky music plays]
+Dialogue: 0,0:00:09.76,0:00:12.09,Default,,0,0,0,,Why do we always get\Nwindow duty?
+Dialogue: 0,0:00:14.35,0:00:16.85,Default,,0,0,0,,There's gotta be a better way\Nto do this.
+Dialogue: 0,0:00:16.93,0:00:18.18,Default,,0,0,0,,-Yeah.\N-Oof!
+Dialogue: 0,0:00:18.26,0:00:19.18,Default,,0,0,0,,You missed a spot!
+Dialogue: 0,0:00:19.56,0:00:21.23,Default,,0,0,0,,Ha ha ha!
+Dialogue: 0,0:00:21.31,0:00:23.64,Default,,0,0,0,,-I'm gonna buff the ugly out of you!\N-Ha ha ha!
+Dialogue: 0,0:00:23.72,0:00:25.55,Default,,0,0,0,,[playful laughter]
+Dialogue: 0,0:00:25.64,0:00:27.64,Default,,0,0,0,,-Ha ha ha!\N-Ha ha ha-- [thud] Oof!
+Dialogue: 0,0:00:27.72,0:00:29.60,Default,,0,0,0,,Uh...!
+Dialogue: 0,0:00:30.39,0:00:31.72,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:00:31.72,0:00:32.89,Default,,0,0,0,,[Teletraan-X] ALERT!
+Dialogue: 0,0:00:32.89,0:00:37.14,Default,,0,0,0,,We're entering an uncharted\Nasteroid field. ALERT!
+Dialogue: 0,0:00:37.14,0:00:39.02,Default,,0,0,0,,That is a lot of rocks.
+Dialogue: 0,0:00:39.10,0:00:40.93,Default,,0,0,0,,RUN!
+Dialogue: 0,0:00:43.85,0:00:45.89,Default,,0,0,0,,[rock music plays]
+Dialogue: 0,0:01:01.72,0:01:04.10,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
+Dialogue: 0,0:01:07.97,0:01:10.22,Default,,0,0,0,,[thud]
+Dialogue: 0,0:01:10.31,0:01:12.48,Default,,0,0,0,,We must take a safer route.
+Dialogue: 0,0:01:12.56,0:01:14.02,Default,,0,0,0,,Teletraan-X,
+Dialogue: 0,0:01:14.10,0:01:16.60,Default,,0,0,0,,plot a course\Naround the asteroid field.
+Dialogue: 0,0:01:16.68,0:01:18.18,Default,,0,0,0,,Course plotted!
+Dialogue: 0,0:01:18.26,0:01:20.26,Default,,0,0,0,,And I've taken into account\Nthe solar winds.
+Dialogue: 0,0:01:20.35,0:01:22.52,Default,,0,0,0,,They're really strong\Nout there today!
+Dialogue: 0,0:01:22.60,0:01:24.35,Default,,0,0,0,,Solar winds?
+Dialogue: 0,0:01:24.43,0:01:26.18,Default,,0,0,0,,Asteroid field?
+Dialogue: 0,0:01:26.26,0:01:28.18,Default,,0,0,0,,You thinking what I'm thinking?
+Dialogue: 0,0:01:28.26,0:01:30.18,Default,,0,0,0,,I do not know\Nwhat you are thinking.
+Dialogue: 0,0:01:30.26,0:01:32.43,Default,,0,0,0,,Let's roll!
+Dialogue: 0,0:01:36.31,0:01:38.94,Default,,0,0,0,,It is glorious!\NWhat is it?
+Dialogue: 0,0:01:39.01,0:01:41.18,Default,,0,0,0,,It's a solar wave board!
+Dialogue: 0,0:01:41.26,0:01:43.89,Default,,0,0,0,,We'll slip out,\Ncatch some solar waves...
+Dialogue: 0,0:01:43.97,0:01:46.68,Default,,0,0,0,,And surf our way through\Nthis asteroid field!
+Dialogue: 0,0:01:46.76,0:01:49.93,Default,,0,0,0,,-It's gonna be awesome!\N-But what about the Ark?
+Dialogue: 0,0:01:50.01,0:01:52.43,Default,,0,0,0,,We'll be waiting for them\Non the other side.
+Dialogue: 0,0:01:52.51,0:01:54.76,Default,,0,0,0,,Then I am ready\Nfor some awesome!
+Dialogue: 0,0:01:55.76,0:01:57.26,Default,,0,0,0,,Woohoo!
+Dialogue: 0,0:01:57.35,0:01:58.93,Default,,0,0,0,,Ha ha ha!
+Dialogue: 0,0:01:59.01,0:02:01.18,Default,,0,0,0,,Whooaaa..!
+Dialogue: 0,0:02:03.35,0:02:05.56,Default,,0,0,0,,Yeah! Check this out!
+Dialogue: 0,0:02:06.18,0:02:08.18,Default,,0,0,0,,Woohoo!
+Dialogue: 0,0:02:08.26,0:02:10.30,Default,,0,0,0,,Ha ha ha!
+Dialogue: 0,0:02:13.35,0:02:15.35,Default,,0,0,0,,Wooo! Yeah!
+Dialogue: 0,0:02:15.43,0:02:17.89,Default,,0,0,0,,Whoaoaoaoa...!
+Dialogue: 0,0:02:17.97,0:02:20.18,Default,,0,0,0,,-[thud]\N-[sigh]
+Dialogue: 0,0:02:21.35,0:02:23.52,Default,,0,0,0,,-Woohoo!\N-Show off!
+Dialogue: 0,0:02:24.10,0:02:25.93,Default,,0,0,0,,Wooo!
+Dialogue: 0,0:02:27.72,0:02:29.30,Default,,0,0,0,,Whoa...
+Dialogue: 0,0:02:29.39,0:02:31.39,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:02:31.47,0:02:33.89,Default,,0,0,0,,Wooooo!
+Dialogue: 0,0:02:33.97,0:02:35.85,Default,,0,0,0,,Aaaaaaaaah --\NOof!
+Dialogue: 0,0:02:35.93,0:02:37.43,Default,,0,0,0,,Waaahhhhh!
+Dialogue: 0,0:02:37.51,0:02:39.80,Default,,0,0,0,,Aaaaah...Oof!\NAaaahh..!
+Dialogue: 0,0:02:43.31,0:02:45.23,Default,,0,0,0,,Ha!
+Dialogue: 0,0:02:49.51,0:02:51.34,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:02:55.10,0:02:56.73,Default,,0,0,0,,-There ya go!\N-Ooh! Ah!
+Dialogue: 0,0:02:56.81,0:02:58.19,Default,,0,0,0,,-Bend your knees!\N-Oh! Oof!
+Dialogue: 0,0:02:58.26,0:02:59.39,Default,,0,0,0,,Keep trying!
+Dialogue: 0,0:02:59.56,0:03:01.52,Default,,0,0,0,,It's all about balance!
+Dialogue: 0,0:03:01.60,0:03:03.81,Default,,0,0,0,,Whaoaoaoaoa!
+Dialogue: 0,0:03:05.51,0:03:08.30,Default,,0,0,0,,Maybe Cheetor's not cut out\Nfor space surfing.
+Dialogue: 0,0:03:08.39,0:03:10.39,Default,,0,0,0,,Wait! I got it!
+Dialogue: 0,0:03:10.47,0:03:11.30,Default,,0,0,0,,I got it!
+Dialogue: 0,0:03:11.81,0:03:12.94,Default,,0,0,0,,-Whoa!\N-Look out!
+Dialogue: 0,0:03:13.01,0:03:14.55,Default,,0,0,0,,Behold!
+Dialogue: 0,0:03:14.64,0:03:16.93,Default,,0,0,0,,I am awesome!
+Dialogue: 0,0:03:17.01,0:03:19.39,Default,,0,0,0,,That's more like it! Come on!
+Dialogue: 0,0:03:19.47,0:03:21.39,Default,,0,0,0,,[rock music plays]
+Dialogue: 0,0:03:27.56,0:03:29.85,Default,,0,0,0,,Woooo!\N[roar!]
+Dialogue: 0,0:03:30.68,0:03:32.76,Default,,0,0,0,,He's... really good!
+Dialogue: 0,0:03:32.85,0:03:35.18,Default,,0,0,0,,-Hey, Cheets!\N-Wait for us!
+Dialogue: 0,0:03:37.10,0:03:38.93,Default,,0,0,0,,[ominous music plays]
+Dialogue: 0,0:03:44.01,0:03:45.68,Default,,0,0,0,,Hold on.
+Dialogue: 0,0:03:45.76,0:03:47.59,Default,,0,0,0,,There's something weird\Nabout these asteroids.
+Dialogue: 0,0:03:47.68,0:03:49.39,Default,,0,0,0,,What is it?
+Dialogue: 0,0:03:49.47,0:03:52.47,Default,,0,0,0,,Come on, it's just\Na bunch of rocks!
+Dialogue: 0,0:03:52.56,0:03:55.10,Default,,0,0,0,,This one appears to have a face.
+Dialogue: 0,0:04:06.68,0:04:08.22,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:04:08.31,0:04:10.23,Default,,0,0,0,,[epic music plays]
+Dialogue: 0,0:04:15.26,0:04:17.34,Default,,0,0,0,,Let's do it!
+Dialogue: 0,0:04:21.56,0:04:24.27,Default,,0,0,0,,Can one do this\Nwith all asteroids?
+Dialogue: 0,0:04:26.14,0:04:28.52,Default,,0,0,0,,No. Definitely not.
+Dialogue: 0,0:04:30.10,0:04:33.23,Default,,0,0,0,,This isn't a normal\Nasteroid field.
+Dialogue: 0,0:04:33.31,0:04:36.02,Default,,0,0,0,,Does anyone else hear\Nthat crackling noise?
+Dialogue: 0,0:04:36.10,0:04:38.27,Default,,0,0,0,,Crackling? That's gotta be...
+Dialogue: 0,0:04:39.39,0:04:41.68,Default,,0,0,0,,A BIG ONE!
+Dialogue: 0,0:04:42.93,0:04:44.93,Default,,0,0,0,,Ah!
+Dialogue: 0,0:04:46.01,0:04:48.05,Default,,0,0,0,,Aaaahhhhhh!
+Dialogue: 0,0:04:49.51,0:04:51.64,Default,,0,0,0,,Oh oh!
+Dialogue: 0,0:04:51.72,0:04:55.18,Default,,0,0,0,,-Agh!\N-It's alive bro! Go get the boss!
+Dialogue: 0,0:04:55.26,0:04:58.22,Default,,0,0,0,,Bumblebee? Hot Rod?\NCan you hear me?
+Dialogue: 0,0:04:58.31,0:04:59.85,Default,,0,0,0,,They're gone, bro.
+Dialogue: 0,0:04:59.93,0:05:02.51,Default,,0,0,0,,If you can't ride,\Nstay off the waves.
+Dialogue: 0,0:05:02.60,0:05:05.98,Default,,0,0,0,,Who are you? And why are you\Nhanging out here?
+Dialogue: 0,0:05:06.06,0:05:08.10,Default,,0,0,0,,-[thud]\N-We're the Fins!
+Dialogue: 0,0:05:08.18,0:05:09.97,Default,,0,0,0,,This is our turf!
+Dialogue: 0,0:05:10.06,0:05:11.98,Default,,0,0,0,,Oh! This is your turf!
+Dialogue: 0,0:05:12.06,0:05:14.35,Default,,0,0,0,,And is this all of it?
+Dialogue: 0,0:05:15.22,0:05:16.85,Default,,0,0,0,,That's right.
+Dialogue: 0,0:05:16.93,0:05:18.72,Default,,0,0,0,,And you're trespassing!
+Dialogue: 0,0:05:18.81,0:05:21.19,Default,,0,0,0,,What are you?\NA spy for the Tails?
+Dialogue: 0,0:05:21.26,0:05:24.14,Default,,0,0,0,,I have a tail but I am\Nnot a spy!
+Dialogue: 0,0:05:24.22,0:05:27.64,Default,,0,0,0,,I am Cheetor and I need\Nto go find my friends.
+Dialogue: 0,0:05:28.85,0:05:30.98,Default,,0,0,0,,-[ding]\N-Whoa! [thud]
+Dialogue: 0,0:05:31.06,0:05:33.19,Default,,0,0,0,,Hey! You should not do that!
+Dialogue: 0,0:05:33.26,0:05:36.14,Default,,0,0,0,,You think we're just gonna let\Nyou leave and tell Backbite
+Dialogue: 0,0:05:36.22,0:05:38.47,Default,,0,0,0,,that the Fins are taking back\Nthe park?
+Dialogue: 0,0:05:38.56,0:05:40.35,Default,,0,0,0,,[mechanical growling]
+Dialogue: 0,0:05:40.43,0:05:41.68,Default,,0,0,0,,-[chomp]\N-Agh!
+Dialogue: 0,0:05:41.68,0:05:44.39,Default,,0,0,0,,-Oof!\N-[snarls]
+Dialogue: 0,0:05:45.97,0:05:47.97,Default,,0,0,0,,-[wack]\N-Ohhhhhh!
+Dialogue: 0,0:05:48.06,0:05:49.98,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:05:50.06,0:05:51.77,Default,,0,0,0,,[growl]
+Dialogue: 0,0:05:51.85,0:05:53.60,Default,,0,0,0,,-[gasps]\N-Whoa!
+Dialogue: 0,0:05:53.68,0:05:55.31,Default,,0,0,0,,Hey!
+Dialogue: 0,0:05:55.39,0:05:57.68,Default,,0,0,0,,You can really throw down!
+Dialogue: 0,0:05:57.76,0:05:59.93,Default,,0,0,0,,Welcome to the Fins.
+Dialogue: 0,0:06:00.01,0:06:01.84,Default,,0,0,0,,Uh, thank you?
+Dialogue: 0,0:06:01.93,0:06:03.56,Default,,0,0,0,,Come on, let's go.
+Dialogue: 0,0:06:03.64,0:06:06.39,Default,,0,0,0,,-Fins! To the park.\N-[fighting cheers]
+Dialogue: 0,0:06:06.47,0:06:09.18,Default,,0,0,0,,I am not a Fin! I do not want\Nto go to the park.
+Dialogue: 0,0:06:13.60,0:06:15.31,Default,,0,0,0,,I'm telling ya,
+Dialogue: 0,0:06:15.39,0:06:17.10,Default,,0,0,0,,anybody who is anybody
+Dialogue: 0,0:06:17.18,0:06:19.47,Default,,0,0,0,,is gonna be here for the rumble.
+Dialogue: 0,0:06:19.56,0:06:21.81,Default,,0,0,0,,Why is your world in pieces?
+Dialogue: 0,0:06:21.89,0:06:23.89,Default,,0,0,0,,Our planet got destroyed.
+Dialogue: 0,0:06:23.97,0:06:27.51,Default,,0,0,0,,This park is\Nthe biggest chunk left.
+Dialogue: 0,0:06:27.60,0:06:30.35,Default,,0,0,0,,And it belongs to us-- the Fins!
+Dialogue: 0,0:06:30.43,0:06:34.26,Default,,0,0,0,,Look what the Tails have done\Nto the statue of Lord Gnaw!
+Dialogue: 0,0:06:34.35,0:06:36.52,Default,,0,0,0,,The Tails have ruined our Park!
+Dialogue: 0,0:06:36.60,0:06:40.68,Default,,0,0,0,,-And today we take it back.\N-[cheers]
+Dialogue: 0,0:06:40.76,0:06:42.93,Default,,0,0,0,,And the park will be ours\Nforever
+Dialogue: 0,0:06:43.01,0:06:46.59,Default,,0,0,0,,-with the help of Cheetor!\N-[cheers]
+Dialogue: 0,0:06:46.68,0:06:48.81,Default,,0,0,0,,Cheetor! Cheetor! Cheetor!
+Dialogue: 0,0:06:48.89,0:06:50.85,Default,,0,0,0,,-Cheetor! Cheetor!\N-Wait! What? I cannot--
+Dialogue: 0,0:06:50.93,0:06:52.56,Default,,0,0,0,,[snarling]
+Dialogue: 0,0:06:52.64,0:06:55.43,Default,,0,0,0,,This here is the Tail's park,\NJawsy.
+Dialogue: 0,0:06:55.51,0:06:58.39,Default,,0,0,0,,Get back to your little piece\Nof sidewalk!
+Dialogue: 0,0:06:58.47,0:07:01.05,Default,,0,0,0,,That's not gonna happen,\NBackbite!
+Dialogue: 0,0:07:01.14,0:07:03.52,Default,,0,0,0,,Now that we got Cheetor!
+Dialogue: 0,0:07:03.60,0:07:06.98,Default,,0,0,0,,Oh! Got yourself\Nsome new muscle, huh?
+Dialogue: 0,0:07:07.06,0:07:09.10,Default,,0,0,0,,Us, too.
+Dialogue: 0,0:07:09.18,0:07:10.85,Default,,0,0,0,,[effort grunts]
+Dialogue: 0,0:07:10.93,0:07:12.93,Default,,0,0,0,,[shocked gasps]
+Dialogue: 0,0:07:13.93,0:07:16.68,Default,,0,0,0,,-Bumblebee!\N-Cheetor!
+Dialogue: 0,0:07:16.76,0:07:18.89,Default,,0,0,0,,I thought you were wiped out\Nin that solar wave!
+Dialogue: 0,0:07:18.97,0:07:22.22,Default,,0,0,0,,Huh? FINS!\NRUMBLE!
+Dialogue: 0,0:07:22.31,0:07:24.35,Default,,0,0,0,,TAILS! TAKE 'EM DOWN!
+Dialogue: 0,0:07:24.43,0:07:26.31,Default,,0,0,0,,[fighting grunts]
+Dialogue: 0,0:07:27.26,0:07:29.34,Default,,0,0,0,,[combat and struggle noises]
+Dialogue: 0,0:07:33.26,0:07:35.18,Default,,0,0,0,,[impact grunts]
+Dialogue: 0,0:07:35.97,0:07:37.85,Default,,0,0,0,,[fighting noises]
+Dialogue: 0,0:07:39.68,0:07:41.85,Default,,0,0,0,,Why must they fight one another?
+Dialogue: 0,0:07:43.97,0:07:46.10,Default,,0,0,0,,Aaghhhh!
+Dialogue: 0,0:07:46.18,0:07:48.72,Default,,0,0,0,,Snouts rule this park!
+Dialogue: 0,0:07:49.18,0:07:51.01,Default,,0,0,0,,[blast]
+Dialogue: 0,0:07:52.18,0:07:53.93,Default,,0,0,0,,[effort grunts]
+Dialogue: 0,0:07:56.31,0:07:57.89,Default,,0,0,0,,Bee! Cheetor!
+Dialogue: 0,0:07:57.97,0:08:00.76,Default,,0,0,0,,What are you two doing\Nin our park?
+Dialogue: 0,0:08:00.85,0:08:02.73,Default,,0,0,0,,[both] YOUR park?
+Dialogue: 0,0:08:02.81,0:08:04.85,Default,,0,0,0,,Yeah. The Snouts.
+Dialogue: 0,0:08:04.93,0:08:06.68,Default,,0,0,0,,This place is our territory.
+Dialogue: 0,0:08:06.76,0:08:09.14,Default,,0,0,0,,Tell your crews to back off!
+Dialogue: 0,0:08:09.97,0:08:12.43,Default,,0,0,0,,Hot Rod! Look out!
+Dialogue: 0,0:08:12.51,0:08:14.39,Default,,0,0,0,,[vicious snarling]
+Dialogue: 0,0:08:18.06,0:08:19.77,Default,,0,0,0,,[pathetic croak]
+Dialogue: 0,0:08:19.85,0:08:22.10,Default,,0,0,0,,Wait... Was that one\Nof my Snouts?
+Dialogue: 0,0:08:22.18,0:08:24.35,Default,,0,0,0,,This must stop.
+Dialogue: 0,0:08:25.64,0:08:27.72,Default,,0,0,0,,[fighting noises]
+Dialogue: 0,0:08:29.39,0:08:31.35,Default,,0,0,0,,RRRROOOAR!
+Dialogue: 0,0:08:32.64,0:08:34.35,Default,,0,0,0,,You must not fight one another.
+Dialogue: 0,0:08:34.43,0:08:36.43,Default,,0,0,0,,You are one people.
+Dialogue: 0,0:08:36.51,0:08:38.30,Default,,0,0,0,,You even look alike.
+Dialogue: 0,0:08:38.39,0:08:40.27,Default,,0,0,0,,You should join together\Nin peace and--
+Dialogue: 0,0:08:40.35,0:08:42.27,Default,,0,0,0,,We don't look alike!
+Dialogue: 0,0:08:42.35,0:08:45.23,Default,,0,0,0,,What are ya, color blind?
+Dialogue: 0,0:08:45.31,0:08:47.48,Default,,0,0,0,,[snarls and growls]
+Dialogue: 0,0:08:48.22,0:08:49.51,Default,,0,0,0,,Hey, Cheets.
+Dialogue: 0,0:08:49.60,0:08:51.68,Default,,0,0,0,,I think we better go catch up\Nwith the Ark.
+Dialogue: 0,0:08:51.76,0:08:54.01,Default,,0,0,0,,Join together as one people.
+Dialogue: 0,0:08:54.10,0:08:57.68,Default,,0,0,0,,You are stronger together\Nthan apart.
+Dialogue: 0,0:08:57.76,0:09:00.01,Default,,0,0,0,,Yeah, maybe you're right.
+Dialogue: 0,0:09:00.10,0:09:02.31,Default,,0,0,0,,Let's join together.
+Dialogue: 0,0:09:02.39,0:09:04.72,Default,,0,0,0,,-And get 'em!\N-[battle cries]
+Dialogue: 0,0:09:16.68,0:09:18.81,Default,,0,0,0,,Faster! They're catching up!
+Dialogue: 0,0:09:22.14,0:09:25.18,Default,,0,0,0,,Good thing you helped these\Nvicious monsters join together!
+Dialogue: 0,0:09:25.26,0:09:27.68,Default,,0,0,0,,Join together... Of course!
+Dialogue: 0,0:09:27.76,0:09:30.59,Default,,0,0,0,,If only we could get back\Nto the Ark... [gasp]
+Dialogue: 0,0:09:34.22,0:09:36.26,Default,,0,0,0,,Huh!
+Dialogue: 0,0:09:36.35,0:09:38.14,Default,,0,0,0,,You're on Autobot turf now.
+Dialogue: 0,0:09:38.22,0:09:40.93,Default,,0,0,0,,-[Hot Shot] So bring it on!\N-[charging grunts]
+Dialogue: 0,0:09:41.01,0:09:43.18,Default,,0,0,0,,Wait! Do not bring it on!
+Dialogue: 0,0:09:43.26,0:09:45.14,Default,,0,0,0,,I will bring it to you.
+Dialogue: 0,0:09:45.22,0:09:47.47,Default,,0,0,0,,What is Cheetor doing?
+Dialogue: 0,0:09:50.93,0:09:53.06,Default,,0,0,0,,[ethereal whirring]
+Dialogue: 0,0:09:55.89,0:09:58.22,Default,,0,0,0,,[angelic chanting]
+Dialogue: 0,0:10:09.93,0:10:11.72,Default,,0,0,0,,What has happened here?
+Dialogue: 0,0:10:11.81,0:10:14.60,Default,,0,0,0,,The power of the Allspark\Nrestored their home world.
+Dialogue: 0,0:10:14.68,0:10:18.76,Default,,0,0,0,,Are you sure it's supposed\Nto look like that?
+Dialogue: 0,0:10:18.85,0:10:21.35,Default,,0,0,0,,[Cheetor] No.\NBut they seem to like it!
+Dialogue: 0,0:10:21.43,0:10:23.35,Default,,0,0,0,,-Truce, bros?\N-Truce!
+Dialogue: 0,0:10:23.43,0:10:25.35,Default,,0,0,0,,-[gasp]\N-[celebratory cheers]
+Dialogue: 0,0:10:29.93,0:10:36.93,Default,,0,0,0,,♪♪
+Dialogue: 0,0:10:37.72,0:10:40.22,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
